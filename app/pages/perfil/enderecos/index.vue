@@ -59,7 +59,7 @@ await getMyAddresses()
       <button
         @click="navigateTo('/perfil/enderecos/novo')"
         type="button"
-        class="flex items-center gap-2 bg-[#0D9488] text-white font-bold text-[18px] py-1 px-2 rounded-[10px]"
+        class="flex items-center gap-2 bg-[#0D9488] text-white font-bold text-[16px] py-1 px-2 rounded-[10px]"
       >
         <LucidePlus :size="24" stroke-width="2" />
         Adicionar

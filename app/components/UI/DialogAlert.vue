@@ -61,10 +61,10 @@ const getCloseButtonColor = (): string => {
             }"
             class="flex flex-col items-start"
           >
-            <h3 class="font-semibold text-[15px]">
+            <h3 class="font-semibold text-[16px]">
               {{ title }}
             </h3>
-            <p class="text-[13px]">
+            <p class="text-[12px]">
               {{ message }}
             </p>
           </div>

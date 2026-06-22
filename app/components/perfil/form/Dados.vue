@@ -142,7 +142,7 @@ watch(isFormDisabled, (newValue) => {
     class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] space-y-6"
   >
     <div class="w-full flex justify-between items-center">
-      <h1 class="text-[#134E4A] text-[18px] font-semibold">
+      <h1 class="text-[#134E4A] text-[16px] font-semibold">
         Informações Pessoais
       </h1>
 

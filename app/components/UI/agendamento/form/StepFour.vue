@@ -104,7 +104,7 @@ watch(
       <div
         class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] space-y-7"
       >
-        <h1 class="text-[#042F2E] text-[24px] font-semibold">
+        <h1 class="text-[#042F2E] text-[16px] font-semibold">
           Escolha o Horário
         </h1>
 

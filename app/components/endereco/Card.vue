@@ -88,7 +88,7 @@ const handleDeleteAddress = async () => {
           class="flex items-center gap-1 bg-[#99F6E480] rounded-[60px] px-2 py-0.5 font-medium text-[#115E59]"
         >
           <LucideStar :size="12" />
-          <span class="text-[10px]">Principal</span>
+          <span class="text-[12px]">Principal</span>
         </div>
       </div>
 
@@ -116,13 +116,13 @@ const handleDeleteAddress = async () => {
     </div>
 
     <div class="w-full gap-1.5">
-      <p class="text-[#3F3F46B2] text-[13px] font-normal">
+      <p class="text-[#3F3F46B2] text-[12px] font-normal">
         {{ data.street }}, {{ data.number }}
       </p>
-      <p class="text-[#3F3F46B2] text-[13px] font-normal">
+      <p class="text-[#3F3F46B2] text-[12px] font-normal">
         {{ data.neighborhood }} - {{ data.city }}/{{ data.state }}
       </p>
-      <p class="text-[#3F3F46B2] text-[13px] font-normal">
+      <p class="text-[#3F3F46B2] text-[12px] font-normal">
         CEP: {{ (data.zip_code || '').replace(/(\d{5})(\d{3})/, '$1-$2') }}
       </p>
     </div>
@@ -134,7 +134,7 @@ const handleDeleteAddress = async () => {
       class="flex justify-center items-center gap-2 border-2 border-[#99F6E4] rounded-[10px] py-1 px-2 cursor-pointer"
     >
       <LucideStar :size="14" />
-      <span class="text-[13px] font-medium text-[#115E59]">
+      <span class="text-[12px] font-medium text-[#115E59]">
         Definir como Principal
       </span>
     </button>

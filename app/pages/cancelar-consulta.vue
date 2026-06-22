@@ -29,7 +29,7 @@ const user = ref(auth.getUser())
     <UCard
       class="flex flex-col w-full h-fit rounded-[15px] items-start max-w-2xl"
     >
-      <h1 class="text-[#042F2E] text-[18px] font-normal">
+      <h1 class="text-[#042F2E] text-[16px] font-normal">
         Consulta a ser cancelada
       </h1>
       <p class="text-[#3F3F46] text-[14px] font-normal">
@@ -53,7 +53,7 @@ const user = ref(auth.getUser())
       class="flex flex-col w-full h-fit rounded-[15px] items-start max-w-2xl"
     >
       <div class="flex flex-col">
-        <h1 class="text-[#042F2E] text-[18px] font-normal">
+        <h1 class="text-[#042F2E] text-[16px] font-normal">
           Observações (Opcional)
         </h1>
         <p class="text-[#3F3F46] text-[14px] font-normal">

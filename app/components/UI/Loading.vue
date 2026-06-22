@@ -15,8 +15,8 @@ const useLoading = useLoadingStore()
       >
         <IconLogo class="mr-[-6px]" width="110px" />
       </div>
-      <h1 class="text-white font-bold text-[40px]">Agenda Saúde</h1>
-      <p class="text-[#99F6E4] text-[20px] font-bold">Cuidando da sua saúde</p>
+      <h1 class="text-white font-bold text-[24px]">Agenda Saúde</h1>
+      <p class="text-[#99F6E4] text-[16px] font-bold">Cuidando da sua saúde</p>
 
       <div class="flex items-center gap-2 h-4">
         <div

@@ -132,7 +132,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
           >
             <IconLogo class="mr-[-3px]" width="57px" />
           </div>
-          <h1 class="text-[#042F2E] font-semibold text-[22px]">Cadastre-se</h1>
+          <h1 class="text-[#042F2E] font-semibold text-[18px]">Cadastre-se</h1>
           <p class="text-[#0F766E] text-[14px] font-medium text-center">
             Crie sua conta para acessar o sistema
           </p>
@@ -262,7 +262,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
         </UForm>
 
         <div class="mt-7">
-          <p class="text-[#115E59] text-[13px] font-medium text-center">
+          <p class="text-[#115E59] text-[12px] font-medium text-center">
             Já tem uma conta?
             <NuxtLink to="/login" class="font-bold">Entrar</NuxtLink>
           </p>

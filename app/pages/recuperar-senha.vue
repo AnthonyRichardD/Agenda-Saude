@@ -75,7 +75,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
             <div class="bg-[#0F766E] rounded-[20px] p-3.5">
               <Mail :size="42" stroke-width="1" color="#F0F4F4" />
             </div>
-            <h1 class="text-[#042F2E] font-semibold text-[22px]">
+            <h1 class="text-[#042F2E] font-semibold text-[18px]">
               Esqueceu sua senha?
             </h1>
             <p class="text-[#0F766E] text-[14px] font-medium text-center">
@@ -106,7 +106,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
           </button>
 
           <div class="mt-7">
-            <p class="text-[#115E59] text-[13px] font-medium text-center">
+            <p class="text-[#115E59] text-[12px] font-medium text-center">
               Lembrou da senha?
               <NuxtLink to="/login" class="font-bold">Voltar ao login</NuxtLink>
             </p>

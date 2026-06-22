@@ -20,10 +20,10 @@ const enabled = computed({
 <template>
   <div class="w-full flex justify-between items-center">
     <div class="w-full space-y-1">
-      <h2 class="text-[#042F2E] text-[16px] font-semibold">
+      <h2 class="text-[#042F2E] text-[14px] font-semibold">
         {{ title }}
       </h2>
-      <p class="text-[14px] text-[#3F3F46]">{{ description }}</p>
+      <p class="text-[12px] text-[#3F3F46]">{{ description }}</p>
     </div>
 
     <CustomToggle v-model="enabled" />

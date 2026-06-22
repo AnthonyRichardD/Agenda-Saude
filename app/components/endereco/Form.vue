@@ -58,7 +58,7 @@ onUnmounted(() => {
   >
     <div class="flex justify-start items-center gap-2 mb-4">
       <LucideMapPin :size="24" color="#115E59" />
-      <h1 class="text-[#042F2E] text-[24px] font-semibold">
+      <h1 class="text-[#042F2E] text-[16px] font-semibold">
         {{ type === 'create' ? 'Adicionar Endereço' : 'Editar Endereço' }}
       </h1>
     </div>

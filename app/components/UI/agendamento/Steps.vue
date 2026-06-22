@@ -20,7 +20,7 @@ const props = defineProps({
       :key="step"
     >
       <div
-        class="h-9 w-9 rounded-full flex items-center justify-center text-[20px] font-medium"
+        class="h-9 w-9 rounded-full flex items-center justify-center text-[16px] font-medium"
         :class="{
           'bg-[#DBDBDB] text-[#B8B8B8]': step > useSteps.step,
           'bg-[#0F766E] text-white': step <= useSteps.step,

@@ -32,7 +32,7 @@ const handleFetchUser = async (data: IAuthUser) => {
     <UIHeaderBack title="Meus Perfil" link="/home" />
     <div class="w-full flex flex-col items-center justify-center">
       <PerfilPhoto />
-      <h1 class="text-[#042F2E] text-[20px] font-medium">
+      <h1 class="text-[#042F2E] text-[16px] font-medium">
         {{ user?.full_name }}
       </h1>
       <p class="text-[#3F3F46CC] text-[14px] font-medium mb-4">
@@ -49,8 +49,8 @@ const handleFetchUser = async (data: IAuthUser) => {
           to="/perfil/enderecos"
           class="flex justify-start items-center gap-2 w-full py-2 px-5 cursor-pointer"
         >
-          <LucideMapPin :size="24" color="#042F2E" />
-          <span class="text-[#042F2E] text-[16px] font-medium">
+          <LucideMapPin :size="18" color="#042F2E" />
+          <span class="text-[#042F2E] text-[14px] font-medium">
             Meus Endereços
           </span>
         </NuxtLink>
@@ -58,8 +58,8 @@ const handleFetchUser = async (data: IAuthUser) => {
           class="flex justify-start items-center gap-2 border w-full py-2 px-5 cursor-pointer border-y border-x-0 border-[#99F6E4]"
           type="button"
         >
-          <LucideUser :size="24" color="#042F2E" />
-          <span class="text-[#042F2E] text-[16px] font-medium">
+          <LucideUser :size="18" color="#042F2E" />
+          <span class="text-[#042F2E] text-[14px] font-medium">
             Alterar Senha
           </span>
         </button>
@@ -68,8 +68,8 @@ const handleFetchUser = async (data: IAuthUser) => {
           class="flex justify-start items-center gap-2 w-full py-2 px-5 cursor-pointer"
           @click="auth.logout()"
         >
-          <LucideLogOut :size="24" color="#B91C1C" />
-          <span class="text-[#B91C1C] text-[16px] font-medium">
+          <LucideLogOut :size="18" color="#042F2E" />
+          <span class="text-[#042F2E] text-[14px] font-medium">
             Sair da Conta
           </span>
         </button>

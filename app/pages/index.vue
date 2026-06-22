@@ -12,8 +12,8 @@ import IconLogo from '~/assets/icons/logo.svg?component'
       >
         <IconLogo class="mr-[-3px]" width="110px" />
       </div>
-      <h1 class="text-[#042F2E] font-semibold text-[40px]">Agenda Saúde</h1>
-      <p class="text-[#0F766E] text-[17px] font-medium text-center">
+      <h1 class="text-[#042F2E] font-semibold text-[24px]">Agenda Saúde</h1>
+      <p class="text-[#0F766E] text-[16px] font-medium text-center">
         Cuidando da sua saúde com praticidade
       </p>
     </div>
@@ -34,7 +34,7 @@ import IconLogo from '~/assets/icons/logo.svg?component'
         </button>
       </NuxtLink>
       <div class="mt-7">
-        <p class="text-[#115E59] text-[15px] font-medium text-center">
+        <p class="text-[#115E59] text-[14px] font-medium text-center">
           Ao continuar, você concorda com nossos
           <NuxtLink class="font-bold underline">Termos de Uso</NuxtLink>
           e

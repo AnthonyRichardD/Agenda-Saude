@@ -57,14 +57,14 @@ const formattedDate = computed(() => {
       </div>
     </div>
 
-    <div class="flex flex-row justify-center gap-4 w-full pr-4">
+    <div class="flex flex-row justify-center gap-3 w-full pr-4">
       <button
-        class="flex-1 h-[40px] border-2 border-[#99F6E4] rounded-[10px] text-[#042F2E] hover:bg-[#f1f1f1b2] active:scale-95 transition-all duration-150 ease-in-out"
+        class="flex-1 h-[30px] text-[12px] border-2 border-[#99F6E4] rounded-[8px] text-[#042F2E] hover:bg-[#f1f1f1b2] active:scale-95 transition-all duration-150 ease-in-out"
       >
         Ver Detalhes
       </button>
       <button
-        class="flex-1 h-[40px] border-2 border-[#EF4444CC] rounded-[10px] text-[#EF4444CC] hover:bg-[#f1f1f1b2] active:scale-95 transition-all duration-150 ease-in-out"
+        class="flex-1 h-[30px] text-[12px] border-2 border-[#EF4444CC] rounded-[8px] text-[#EF4444CC] hover:bg-[#f1f1f1b2] active:scale-95 transition-all duration-150 ease-in-out"
       >
         Cancelar
       </button>

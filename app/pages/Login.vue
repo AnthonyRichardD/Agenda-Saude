@@ -80,7 +80,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
             >
               <IconLogo class="mr-[-3px]" width="57px" />
             </div>
-            <h1 class="text-[#042F2E] font-semibold text-[22px]">
+            <h1 class="text-[#042F2E] font-semibold text-[18px]">
               Bem vindo de volta!
             </h1>
             <p class="text-[#0F766E] text-[14px] font-medium text-center">
@@ -111,7 +111,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
               <UIFormCheckBox label="Lembrar de mim?" />
               <NuxtLink
                 to="/recuperar-senha"
-                class="text-[#115E59] text-[13px] font-bold text-center"
+                class="text-[#115E59] text-[12px] font-bold text-center"
                 >Esqueceu a senha?</NuxtLink
               >
             </div>
@@ -126,7 +126,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
         </UForm>
 
         <div class="mt-7">
-          <p class="text-[#115E59] text-[13px] font-medium text-center">
+          <p class="text-[#115E59] text-[12px] font-medium text-center">
             Não tem uma conta?
             <NuxtLink to="/cadastro" class="font-bold">Cadastre-se</NuxtLink>
           </p>

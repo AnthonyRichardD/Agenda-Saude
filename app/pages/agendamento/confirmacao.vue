@@ -57,7 +57,7 @@ onUnmounted(() => {
       color="#0F766E"
     />
     <div class="space-y-[9px] text-center">
-      <h1 class="text-[#042F2E] font-semibold text-[28px]">
+      <h1 class="text-[#042F2E] font-semibold text-[20px]">
         Agendamento Confirmado!
       </h1>
       <p class="text-black text-[16px] font-medium">
@@ -71,7 +71,7 @@ onUnmounted(() => {
       <div class="space-y-6">
         <div class="flex items-center gap-2">
           <LucideUser :size="24" color="#0F766E" />
-          <div class="text-[15px] text-[#042F2E]">
+          <div class="text-[14px] text-[#042F2E]">
             <h2 class="font-bold">{{ selectedService?.label }}</h2>
             <p class="font-medium">{{ selectedDoctor?.label }}</p>
           </div>
@@ -79,7 +79,7 @@ onUnmounted(() => {
 
         <div class="flex items-center gap-2">
           <LucideCalendar :size="24" color="#0F766E" />
-          <div class="text-[15px] text-[#042F2E]">
+          <div class="text-[14px] text-[#042F2E]">
             <h2 class="font-bold">{{ formattedDate }}</h2>
             <p class="font-medium">{{ dayOfWeek }}</p>
           </div>
@@ -87,7 +87,7 @@ onUnmounted(() => {
 
         <div class="flex items-center gap-2">
           <LucideClock :size="24" color="#0F766E" />
-          <div class="text-[15px] text-[#042F2E]">
+          <div class="text-[14px] text-[#042F2E]">
             <h2 class="font-bold">
               {{
                 moment(useScheduling.formData.slot?.start_time).format('HH:mm')
