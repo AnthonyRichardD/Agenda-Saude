@@ -71,6 +71,11 @@ const state = reactive<Partial<Schema>>({
   accept_terms: false,
 })
 
+const passwordLen = computed(() => state.password?.length ?? 0)
+const showPasswordHint = computed(() => passwordLen.value > 0 && passwordLen.value < 8)
+const passwordsTyped = computed(() => (state.password_confirmation?.length ?? 0) > 0)
+const passwordsMismatch = computed(() => passwordsTyped.value && state.password !== state.password_confirmation)
+
 const { createPatient } = usePatientStore()
 const useLoading = useLoadingStore()
 const alertStore = useAlertStore()
@@ -133,6 +138,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
           </p>
         </div>
         <UForm
+          ref="form"
           :schema="schema"
           :state="state"
           class="space-y-4 mt-3"
@@ -212,8 +218,11 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
               v-model="state.password"
               type="password"
               placeholder="Senha"
-              :error="!!error"
+              :error="!!error || showPasswordHint"
             />
+            <p v-if="showPasswordHint" class="text-xs text-red-500 mt-1">
+              Mínimo 8 caracteres (faltam {{ 8 - passwordLen }})
+            </p>
           </UFormField>
 
           <UFormField name="password_confirmation" v-slot="{ error }">
@@ -222,8 +231,11 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
               v-model="state.password_confirmation"
               type="password"
               placeholder="Confirme sua senha"
-              :error="!!error"
+              :error="!!error || passwordsMismatch"
             />
+            <p v-if="passwordsMismatch" class="text-xs text-red-500 mt-1">
+              As senhas não correspondem
+            </p>
           </UFormField>
 
           <UFormField name="terms" v-slot="{ error }">
