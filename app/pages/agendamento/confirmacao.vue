@@ -108,6 +108,7 @@ onUnmounted(() => {
       </UButton>
       <UButton
         type="button"
+        @click="navigateTo('/consultas')"
         class="cursor-pointer bg-transparent w-full border-2 border-[#99F6E4] text-[#042F2E] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-transparent active:bg-transparent"
       >
         Ver minhas consultas

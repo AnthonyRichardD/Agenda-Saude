@@ -14,6 +14,7 @@
     "@nuxt/fonts": "^0.11.4",
     "@nuxt/ui": "^3.3.0",
     "@pinia/nuxt": "^0.11.2",
+    "@tech-leads-club/agent-skills": "^1.4.6",
     "@vite-pwa/nuxt": "^1.0.4",
     "eslint": "^9.32.0",
     "maska": "^3.2.0",

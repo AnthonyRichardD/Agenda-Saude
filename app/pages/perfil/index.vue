@@ -36,7 +36,7 @@ const handleFetchUser = async (data: IAuthUser) => {
         {{ user?.full_name }}
       </h1>
       <p class="text-[#3F3F46CC] text-[14px] font-medium mb-4">
-        {{ formatCpf(auth.getUser().cpf) }}
+        {{ formatCpf(user?.cpf) }}
       </p>
     </div>
     <div class="w-full space-y-[26px]">

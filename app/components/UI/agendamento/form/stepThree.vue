@@ -62,29 +62,22 @@ const isDateAvailable = (day: DateValue): boolean => {
 }
 
 const consultationService = useConsultationService()
-const getAvailableDays = async (professionalId: string) => {
-  const { data, error } =
-    await consultationService.getAvailableDaysByProfessional(professionalId)
 
-  if (error.value) {
-    console.error('Erro ao buscar serviços:', error.value.message)
-  }
-
-  if (data.value) {
-    useScheduling.availableDates = data.value
-  }
+// Restore previously selected date if user navigated back
+if (useScheduling.formData.date) {
+  selectedDate.value = new CalendarDate(
+    Number(moment(useScheduling.formData.date).format('YYYY')),
+    Number(moment(useScheduling.formData.date).format('MM')),
+    Number(moment(useScheduling.formData.date).format('DD'))
+  )
 }
 
-onMounted(async () => {
-  if (useScheduling.formData.date) {
-    selectedDate.value = new CalendarDate(
-      Number(moment(useScheduling.formData.date).format('YYYY')),
-      Number(moment(useScheduling.formData.date).format('MM')),
-      Number(moment(useScheduling.formData.date).format('DD'))
-    )
-  }
-  await getAvailableDays(useScheduling.formData.doctor)
-})
+const { data: availableDaysData } = await consultationService.getAvailableDaysByProfessional(
+  useScheduling.formData.doctor
+)
+if (availableDaysData.value) {
+  useScheduling.availableDates = availableDaysData.value
+}
 </script>
 
 <template>
