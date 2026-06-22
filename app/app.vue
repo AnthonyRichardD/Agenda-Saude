@@ -8,11 +8,17 @@ const router = useRouter()
 const navIsActive = computed(() => {
   return !disabledRoutes.value.includes(router.currentRoute.value.path)
 })
+
+const a11y = useAccessibilityStore()
+const mainStyle = computed(() => ({
+  zoom: a11y.fontZoom,
+  filter: a11y.highContrast ? 'contrast(1.5)' : undefined,
+}))
 </script>
 
 <template>
   <div>
-    <main class="w-full max-w-md mx-auto bg-gray-100 h-full min-h-dvh relative">
+    <main class="w-full max-w-md mx-auto bg-gray-100 h-full min-h-dvh relative" :style="mainStyle">
       <UILoading />
       <UIDialogAlert v-if="isOpen" />
       <UApp>

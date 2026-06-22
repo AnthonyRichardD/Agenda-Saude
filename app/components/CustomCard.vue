@@ -32,7 +32,7 @@ const formattedDate = computed(() => {
           <div
             class="absolute top-0 right-0 px-3 py-0.5 rounded-full flex items-center justify-center bg-[#99F6E480]"
           >
-            <p class="text-[#3F3F46] text-[14px] font-medium text-center">
+            <p class="text-[#3F3F46] text-[10px] font-medium text-center">
               Confirmada
             </p>
           </div>

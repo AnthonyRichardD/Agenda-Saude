@@ -44,6 +44,8 @@ const handleFetchUser = async (data: IAuthUser) => {
 
       <PerfilFormNotification />
 
+      <PerfilFormAcessibilidade />
+
       <div class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1]">
         <NuxtLink
           to="/perfil/enderecos"
