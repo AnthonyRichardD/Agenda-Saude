@@ -22,16 +22,16 @@ const props = defineProps({
       <div
         class="h-9 w-9 rounded-full flex items-center justify-center text-[16px] font-medium"
         :class="{
-          'bg-[#DBDBDB] text-[#B8B8B8]': step > useSteps.step,
-          'bg-[#0F766E] text-white': step <= useSteps.step,
+          'bg-[var(--c-neutral-light)] text-[var(--c-neutral-mid)]': step > useSteps.step,
+          'bg-[var(--c-brand-medium)] text-white': step <= useSteps.step,
         }"
       >
         <span v-if="step >= useSteps.step">{{ step }}</span>
         <LucideCheck v-else class="text-white" :size="17" stroke-width="3" />
       </div>
       <p
-        class="text-[#0F766E] text-[16px] font-medium"
-        :class="{ 'text-[#B8B8B8]': step > useSteps.step }"
+        class="text-[var(--c-brand-medium)] text-[16px] font-medium"
+        :class="{ 'text-[var(--c-neutral-mid)]': step > useSteps.step }"
       >
         {{ props.stepsLabel[step - 1] }}
       </p>

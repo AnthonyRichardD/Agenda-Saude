@@ -15,15 +15,15 @@ const handleBackToHome = () => {
 </script>
 
 <template>
-  <div class="w-full bg-[#EAFDF9] min-h-full p-[20px]">
+  <div class="w-full bg-[var(--c-bg-page)] min-h-full p-[20px]">
     <div class="mb-8 mt-4">
       <button
         type="button"
         @click="handleBackToHome"
         class="flex items-center justify-start gap-4 cursor-pointer"
       >
-        <LucideArrowLeft class="text-[#0D9488]" :size="28" />
-        <h1 class="text-[#042F2E] font-bold text-[20px]">Agendar Consulta</h1>
+        <LucideArrowLeft class="text-[var(--c-brand)]" :size="28" />
+        <h1 class="text-[var(--c-text-primary)] font-bold text-[20px]">Agendar Consulta</h1>
       </button>
     </div>
     <UIAgendamentoSteps

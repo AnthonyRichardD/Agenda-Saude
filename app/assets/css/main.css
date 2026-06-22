@@ -23,6 +23,95 @@
 :root {
   --ui-primary: var(--ui-color-primary-700);
   --ui-secondary: var(--color-customTeal-900);
+
+  /* === DESIGN TOKENS === */
+
+  /* Brand */
+  --c-brand:        #0D9488;
+  --c-brand-dark:   #115E59;
+  --c-brand-darker: #0D4F47;
+  --c-brand-medium: #0F766E;
+
+  /* Text */
+  --c-text-primary:    #042F2E;
+  --c-text-heading:    #134E4A;
+  --c-text-muted:      #3F3F46;
+  --c-text-muted-soft: #3F3F46CC;
+  --c-text-white:      #ffffff;
+
+  /* Backgrounds */
+  --c-bg-page:  #EAFDF9;
+  --c-bg-card:  #FCFFFE;
+  --c-bg-muted: #F0F4F4;
+  --c-bg-hover: #f1f1f1;
+
+  /* Borders / Surfaces */
+  --c-border-card:    #5EEAD4;
+  --c-border-default: #99F6E4;
+  --c-border-subtle:  #CCFBF1;
+  --c-surface-accent: #C8FFF6;
+
+  /* Neutral */
+  --c-neutral-bg:    #F5F5F5;
+  --c-neutral-light: #DBDBDB;
+  --c-neutral-mid:   #B8B8B8;
+
+  /* Danger (preservados no alto contraste) */
+  --c-danger:      #EF4444;
+  --c-danger-soft: #EF4444CC;
+  --c-danger-dark: #B91C1C;
+  --c-danger-bg:   #FEE2E2;
+
+  /* Acentos home */
+  --c-accent-exames:          #8165FFCC;
+  --c-accent-exames-hover:    #7C3AED;
+  --c-accent-meds:            #C98CDD;
+  --c-accent-meds-hover:      #D946EF;
+  --c-accent-emergency:       #D49090;
+
+  /* Info / blue */
+  --c-info-bg:       #D8E9FF;
+  --c-info-text:     #1A4592;
+  --c-info-text-alt: #20488F;
+}
+
+/* Alto contraste: preto e branco */
+[data-high-contrast="true"] {
+  --c-brand:        #000000;
+  --c-brand-dark:   #000000;
+  --c-brand-darker: #000000;
+  --c-brand-medium: #222222;
+
+  --c-text-primary:    #000000;
+  --c-text-heading:    #000000;
+  --c-text-muted:      #333333;
+  --c-text-muted-soft: #333333CC;
+
+  --c-bg-page:  #ffffff;
+  --c-bg-card:  #ffffff;
+  --c-bg-muted: #e0e0e0;
+  --c-bg-hover: #eeeeee;
+
+  --c-border-card:    #000000;
+  --c-border-default: #555555;
+  --c-border-subtle:  #888888;
+  --c-surface-accent: #f5f5f5;
+
+  --c-neutral-bg:    #f0f0f0;
+  --c-neutral-light: #cccccc;
+  --c-neutral-mid:   #888888;
+
+  --c-danger-bg: #f0f0f0;
+
+  --c-accent-exames:          #333333CC;
+  --c-accent-exames-hover:    #000000;
+  --c-accent-meds:            #555555;
+  --c-accent-meds-hover:      #000000;
+  --c-accent-emergency:       #444444;
+
+  --c-info-bg:       #eeeeee;
+  --c-info-text:     #000000;
+  --c-info-text-alt: #000000;
 }
 
 body {

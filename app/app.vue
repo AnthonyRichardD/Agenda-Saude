@@ -12,13 +12,12 @@ const navIsActive = computed(() => {
 const a11y = useAccessibilityStore()
 const mainStyle = computed(() => ({
   zoom: a11y.fontZoom,
-  filter: a11y.highContrast ? 'contrast(1.5)' : undefined,
 }))
 </script>
 
 <template>
   <div>
-    <main class="w-full max-w-md mx-auto bg-gray-100 h-full min-h-dvh relative" :style="mainStyle">
+    <main class="w-full max-w-md mx-auto bg-gray-100 h-full min-h-dvh relative" :style="mainStyle" :data-high-contrast="a11y.highContrast || undefined">
       <UILoading />
       <UIDialogAlert v-if="isOpen" />
       <UApp>

@@ -15,7 +15,7 @@ onMounted(() => {
 const getCloseButtonColor = (): string => {
   switch (type.value) {
     case 'error':
-      return '#EF4444'
+      return 'var(--c-danger)'
     default:
       return '#000000'
   }
@@ -32,7 +32,7 @@ const getCloseButtonColor = (): string => {
           @click.stop
           class="rounded-[10px] p-4 flex gap-3 items-start relative pointer-events-auto shadow-lg"
           :class="{
-            'bg-[#fee2e2]': type === 'error',
+            'bg-[var(--c-danger-bg)]': type === 'error',
             'bg-white': type === 'success',
           }"
         >
@@ -45,19 +45,19 @@ const getCloseButtonColor = (): string => {
           <LucideAlertCircle
             v-if="type === 'error'"
             class="mt-[2px]"
-            color="#B91C1C"
+            :color="'var(--c-danger-dark)'"
             :size="18"
           />
           <LucideCheckCircle
             v-if="type === 'success'"
             class="mt-[2px]"
-            color="#0D9488"
+            :color="'var(--c-brand)'"
             :size="18"
           />
           <div
             :class="{
-              'text-[#B91C1C]': type === 'error',
-              'text-[#0D9488]': type === 'success',
+              'text-[var(--c-danger-dark)]': type === 'error',
+              'text-[var(--c-brand)]': type === 'success',
             }"
             class="flex flex-col items-start"
           >

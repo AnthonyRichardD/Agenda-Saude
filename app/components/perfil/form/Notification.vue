@@ -53,13 +53,13 @@ watch(pushNotificationsEnabled, (newValue, oldValue) => {
 
 <template>
   <div
-    class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] space-y-6"
+    class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-[20px] space-y-6"
   >
     <div class="w-full flex justify-between items-center mb-8">
-      <h1 class="text-[#134E4A] text-[16px] font-semibold">
+      <h1 class="text-[var(--c-text-heading)] text-[16px] font-semibold">
         Configurações de Notificação
       </h1>
-      <LucideBell color="#042F2E" :size="16" :stroke-width="2" />
+      <LucideBell :color="'var(--c-text-primary)'" :size="16" :stroke-width="2" />
     </div>
 
     <SettingsToggle
@@ -68,7 +68,7 @@ watch(pushNotificationsEnabled, (newValue, oldValue) => {
       v-model="emailNotificationsEnabled"
     />
 
-    <hr class="border-[#99F6E4]" />
+    <hr class="border-[var(--c-border-default)]" />
 
     <SettingsToggle
       title="Notificações por SMS"
@@ -76,7 +76,7 @@ watch(pushNotificationsEnabled, (newValue, oldValue) => {
       v-model="smsNotificationsEnabled"
     />
 
-    <hr class="border-[#99F6E4]" />
+    <hr class="border-[var(--c-border-default)]" />
 
     <SettingsToggle
       title="Lembretes de Consulta"

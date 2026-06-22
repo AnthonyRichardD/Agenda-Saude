@@ -102,9 +102,9 @@ watch(
       @submit="onSubmit"
     >
       <div
-        class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] space-y-7"
+        class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-[20px] space-y-7"
       >
-        <h1 class="text-[#042F2E] text-[16px] font-semibold">
+        <h1 class="text-[var(--c-text-primary)] text-[16px] font-semibold">
           Escolha o Horário
         </h1>
 
@@ -114,9 +114,9 @@ watch(
               v-for="slot in useScheduling.slots"
               @click="state.slot = slot"
               :key="slot.slot_id"
-              class="border-2 cursor-pointer border-[#99F6E4] rounded-[10px] p-3 text-center text-[#134E4A] text-[16px] font-medium"
+              class="border-2 cursor-pointer border-[var(--c-border-default)] rounded-[10px] p-3 text-center text-[var(--c-text-heading)] text-[16px] font-medium"
               :class="{
-                'bg-[#0F766E] text-white !border-[#0F766E]':
+                'bg-[var(--c-brand-medium)] text-white !border-[var(--c-brand-medium)]':
                   state.slot?.slot_id == slot.slot_id,
               }"
             >
@@ -129,7 +129,7 @@ watch(
       <div class="flex justify-end">
         <UButton
           type="submit"
-          class="bg-[#134E4A] w-full text-[#F0F4F4] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-[#134E4A]"
+          class="bg-[var(--c-brand-dark)] w-full text-[var(--c-bg-muted)] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-[var(--c-brand-dark)]"
         >
           Confirmar Agendamento
         </UButton>

@@ -74,18 +74,18 @@ const handleDeleteAddress = async () => {
 
 <template>
   <div
-    class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-3.5 space-y-2.5"
+    class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-3.5 space-y-2.5"
   >
     <div class="flex justify-between items-center">
       <div class="flex items-center gap-2">
-        <LucideMapPin :size="24" color="#115E59" />
-        <span class="text-[#042F2E] text-[16px] font-medium">
+        <LucideMapPin :size="24" :color="'var(--c-brand-dark)'" />
+        <span class="text-[var(--c-text-primary)] text-[16px] font-medium">
           {{ data.address_name }}
         </span>
 
         <div
           v-if="data.active"
-          class="flex items-center gap-1 bg-[#99F6E480] rounded-[60px] px-2 py-0.5 font-medium text-[#115E59]"
+          class="flex items-center gap-1 bg-[var(--c-border-default)]/50 rounded-[60px] px-2 py-0.5 font-medium text-[var(--c-brand-dark)]"
         >
           <LucideStar :size="12" />
           <span class="text-[12px]">Principal</span>
@@ -103,26 +103,26 @@ const handleDeleteAddress = async () => {
           class="cursor-pointer"
           :size="19"
           :stroke-width="2.5"
-          color="#042F2E"
+          :color="'var(--c-text-primary)'"
         />
         <LucideTrash2
           @click="showDeleteDialog = true"
           class="cursor-pointer"
           :size="19"
           :stroke-width="2"
-          color="#B91C1C"
+          :color="'var(--c-danger-dark)'"
         />
       </div>
     </div>
 
     <div class="w-full gap-1.5">
-      <p class="text-[#3F3F46B2] text-[12px] font-normal">
+      <p class="text-[var(--c-text-muted)]/70 text-[12px] font-normal">
         {{ data.street }}, {{ data.number }}
       </p>
-      <p class="text-[#3F3F46B2] text-[12px] font-normal">
+      <p class="text-[var(--c-text-muted)]/70 text-[12px] font-normal">
         {{ data.neighborhood }} - {{ data.city }}/{{ data.state }}
       </p>
-      <p class="text-[#3F3F46B2] text-[12px] font-normal">
+      <p class="text-[var(--c-text-muted)]/70 text-[12px] font-normal">
         CEP: {{ (data.zip_code || '').replace(/(\d{5})(\d{3})/, '$1-$2') }}
       </p>
     </div>
@@ -131,10 +131,10 @@ const handleDeleteAddress = async () => {
       v-if="!data.active"
       type="button"
       @click="updatePrimary(data.id)"
-      class="flex justify-center items-center gap-2 border-2 border-[#99F6E4] rounded-[10px] py-1 px-2 cursor-pointer"
+      class="flex justify-center items-center gap-2 border-2 border-[var(--c-border-default)] rounded-[10px] py-1 px-2 cursor-pointer"
     >
       <LucideStar :size="14" />
-      <span class="text-[12px] font-medium text-[#115E59]">
+      <span class="text-[12px] font-medium text-[var(--c-brand-dark)]">
         Definir como Principal
       </span>
     </button>

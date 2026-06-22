@@ -139,10 +139,10 @@ watch(isFormDisabled, (newValue) => {
 
 <template>
   <div
-    class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] space-y-6"
+    class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-[20px] space-y-6"
   >
     <div class="w-full flex justify-between items-center">
-      <h1 class="text-[#134E4A] text-[16px] font-semibold">
+      <h1 class="text-[var(--c-text-heading)] text-[16px] font-semibold">
         Informações Pessoais
       </h1>
 
@@ -150,8 +150,8 @@ watch(isFormDisabled, (newValue) => {
         type="button"
         @click="isFormDisabled = !isFormDisabled"
         :class="{
-          'text-[#042F2E]': isFormDisabled,
-          'bg-[#99F6E4]': !isFormDisabled,
+          'text-[var(--c-text-primary)]': isFormDisabled,
+          'bg-[var(--c-border-default)]': !isFormDisabled,
         }"
         class="flex items-center gap-2 rounded-[10px] px-3 py-1 cursor-pointer"
       >
@@ -219,7 +219,7 @@ watch(isFormDisabled, (newValue) => {
       <div v-if="!isFormDisabled" class="grid grid-cols-2 gap-5">
         <button
           type="submit"
-          class="bg-[#042F2E] text-white font-semibold text-[14px] px-5 py-2 rounded-[10px] cursor-pointer"
+          class="bg-[var(--c-text-primary)] text-white font-semibold text-[14px] px-5 py-2 rounded-[10px] cursor-pointer"
         >
           Salvar Alterações
         </button>
@@ -227,7 +227,7 @@ watch(isFormDisabled, (newValue) => {
         <button
           @click.prevent="isFormDisabled = !isFormDisabled"
           type="button"
-          class="text-[#3F3F46] font-medium border-2 border-[#99F6E4] rounded-[10px] px-5 py-2 cursor-pointer"
+          class="text-[var(--c-text-muted)] font-medium border-2 border-[var(--c-border-default)] rounded-[10px] px-5 py-2 cursor-pointer"
         >
           Cancelar
         </button>

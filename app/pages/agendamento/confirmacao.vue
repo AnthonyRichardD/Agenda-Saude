@@ -48,16 +48,16 @@ onUnmounted(() => {
 
 <template>
   <div
-    class="w-full p-5 bg-[#EAFDF9] min-h-full p-[20px flex justify-center items-center flex-col"
+    class="w-full p-5 bg-[var(--c-bg-page)] min-h-full p-[20px flex justify-center items-center flex-col"
   >
     <LucideCircleCheck
       class="mb-5"
       :size="100"
       stroke-width="1"
-      color="#0F766E"
+      :color="'var(--c-brand-medium)'"
     />
     <div class="space-y-[9px] text-center">
-      <h1 class="text-[#042F2E] font-semibold text-[20px]">
+      <h1 class="text-[var(--c-text-primary)] font-semibold text-[20px]">
         Agendamento Confirmado!
       </h1>
       <p class="text-black text-[16px] font-medium">
@@ -66,28 +66,28 @@ onUnmounted(() => {
     </div>
 
     <div
-      class="w-full my-[26px] bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] space-y-7"
+      class="w-full my-[26px] bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-[20px] space-y-7"
     >
       <div class="space-y-6">
         <div class="flex items-center gap-2">
-          <LucideUser :size="24" color="#0F766E" />
-          <div class="text-[14px] text-[#042F2E]">
+          <LucideUser :size="24" :color="'var(--c-brand-medium)'" />
+          <div class="text-[14px] text-[var(--c-text-primary)]">
             <h2 class="font-bold">{{ selectedService?.label }}</h2>
             <p class="font-medium">{{ selectedDoctor?.label }}</p>
           </div>
         </div>
 
         <div class="flex items-center gap-2">
-          <LucideCalendar :size="24" color="#0F766E" />
-          <div class="text-[14px] text-[#042F2E]">
+          <LucideCalendar :size="24" :color="'var(--c-brand-medium)'" />
+          <div class="text-[14px] text-[var(--c-text-primary)]">
             <h2 class="font-bold">{{ formattedDate }}</h2>
             <p class="font-medium">{{ dayOfWeek }}</p>
           </div>
         </div>
 
         <div class="flex items-center gap-2">
-          <LucideClock :size="24" color="#0F766E" />
-          <div class="text-[14px] text-[#042F2E]">
+          <LucideClock :size="24" :color="'var(--c-brand-medium)'" />
+          <div class="text-[14px] text-[var(--c-text-primary)]">
             <h2 class="font-bold">
               {{
                 moment(useScheduling.formData.slot?.start_time).format('HH:mm')
@@ -102,14 +102,14 @@ onUnmounted(() => {
       <UButton
         @click="navigateTo('/home')"
         type="button"
-        class="cursor-pointer bg-[#134E4A] w-full text-[#F0F4F4] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-[#134E4A] active:bg-[#134E4A]"
+        class="cursor-pointer bg-[var(--c-text-heading)] w-full text-[var(--c-bg-muted)] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-[var(--c-text-heading)] active:bg-[var(--c-text-heading)]"
       >
         Voltar ao Início
       </UButton>
       <UButton
         type="button"
         @click="navigateTo('/consultas')"
-        class="cursor-pointer bg-transparent w-full border-2 border-[#99F6E4] text-[#042F2E] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-transparent active:bg-transparent"
+        class="cursor-pointer bg-transparent w-full border-2 border-[var(--c-border-default)] text-[var(--c-text-primary)] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-transparent active:bg-transparent"
       >
         Ver minhas consultas
       </UButton>

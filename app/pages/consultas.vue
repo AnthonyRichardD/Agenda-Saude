@@ -54,7 +54,7 @@ watch(currentTab, async () => {
 
 <template>
   <div
-    class="flex flex-col w-full min-h-dvh bg-[#EAFDF9] p-[20px] pb-[70px] py-8 gap-3"
+    class="flex flex-col w-full min-h-dvh bg-[var(--c-bg-page)] p-[20px] pb-[70px] py-8 gap-3"
   >
     <UIHeaderBack title="Minhas Consultas" link="/home" />
 
@@ -74,7 +74,7 @@ watch(currentTab, async () => {
       />
     </div>
     <div class="w-full flex items-center justify-center" v-else>
-      <p class="text-[#0F766E] text-[16px]">Nenhuma Registro encontrado</p>
+      <p class="text-[var(--c-brand-medium)] text-[16px]">Nenhuma Registro encontrado</p>
     </div>
   </div>
 </template>

@@ -64,7 +64,7 @@ const inputType = computed(() => {
   <div class="flex flex-col gap-1" :class="props.class">
     <label
       v-if="props.label"
-      class="text-[#134E4A] font-semibold text-[14px]"
+      class="text-[var(--c-text-heading)] font-semibold text-[14px]"
       >{{ props.label }}</label
     >
 
@@ -76,12 +76,12 @@ const inputType = computed(() => {
         v-model="internalValue"
         :type="inputType"
         :placeholder="props.placeholder"
-        class="block w-full text-[#115E59] h-[45px] px-3 py-2 font-normal placeholder:text-[#115E5980] bg-white bg-clip-padding border-2 rounded-lg transition-colors duration-200 focus:bg-white focus:outline-none"
+        class="block w-full text-[var(--c-brand-dark)] h-[45px] px-3 py-2 font-normal placeholder:text-[var(--c-brand-dark)]/50 bg-white bg-clip-padding border-2 rounded-lg transition-colors duration-200 focus:bg-white focus:outline-none"
         :class="{
-          'border-[#EF4444]': props.error,
-          'border-[#99F6E4] focus:border-teal-500': !props.error,
+          'border-[var(--c-danger)]': props.error,
+          'border-[var(--c-border-default)] focus:border-teal-500': !props.error,
           'pr-10': props.type === 'password',
-          '!text-[#115E5980]': props.isDisabled,
+          '!text-[var(--c-brand-dark)]/50': props.isDisabled,
         }"
       />
 
@@ -90,7 +90,7 @@ const inputType = computed(() => {
         v-if="props.type === 'password'"
         type="button"
         @click="togglePasswordVisibility"
-        class="absolute inset-y-0 right-0 flex items-center pr-3 text-[#115E59] cursor-pointer"
+        class="absolute inset-y-0 right-0 flex items-center pr-3 text-[var(--c-brand-dark)] cursor-pointer"
         aria-label="Alternar visibilidade da senha"
       >
         <LucideEyeOff v-if="isPasswordVisible" name="EyeOff" class="h-5 w-5" />

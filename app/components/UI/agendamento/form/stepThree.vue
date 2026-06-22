@@ -90,14 +90,14 @@ if (availableDaysData.value) {
       @submit="onSubmit"
     >
       <div
-        class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px] flex flex-col justify-center items-center gap-4"
+        class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-[20px] flex flex-col justify-center items-center gap-4"
       >
-        <h1 class="text-[#042F2E] text-[16px] font-semibold w-full text-start">
+        <h1 class="text-[var(--c-text-primary)] text-[16px] font-semibold w-full text-start">
           Escolha a Data
         </h1>
         <UFormField class="w-full max-w-xs" name="date">
           <div
-            class="w-full bg-white border-2 border-[#99F6E4] p-2 rounded-[15px]"
+            class="w-full bg-white border-2 border-[var(--c-border-default)] p-2 rounded-[15px]"
           >
             <UCalendar
               v-model="selectedDate"
@@ -123,7 +123,7 @@ if (availableDaysData.value) {
         </UFormField>
         <div
           v-if="state.date == ''"
-          class="bg-[#D8E9FF] text-[12px] w-full max-w-xs h-[53px] text-[#1A4592CC] flex justify-center items-center rounded-[15px] p-3 pl-6"
+          class="bg-[var(--c-info-bg)] text-[12px] w-full max-w-xs h-[53px] text-[var(--c-info-text)] flex justify-center items-center rounded-[15px] p-3 pl-6"
         >
           <p>
             <span class="font-bold"> Dica: </span>
@@ -137,7 +137,7 @@ if (availableDaysData.value) {
       <div class="flex justify-end">
         <UButton
           type="submit"
-          class="bg-[#134E4A] w-full text-[#F0F4F4] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-[#134E4A]"
+          class="bg-[var(--c-brand-dark)] w-full text-[var(--c-bg-muted)] text-[16px] font-extrabold flex justify-center items-center h-[50px] rounded-[15px] hover:bg-[var(--c-brand-dark)]"
         >
           Continuar
         </UButton>

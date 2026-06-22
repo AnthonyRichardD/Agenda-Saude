@@ -28,14 +28,14 @@ const handleFetchUser = async (data: IAuthUser) => {
 </script>
 
 <template>
-  <div class="w-full bg-[#EAFDF9] min-h-full p-[20px]">
+  <div class="w-full bg-[var(--c-bg-page)] min-h-full p-[20px]">
     <UIHeaderBack title="Meus Perfil" link="/home" />
     <div class="w-full flex flex-col items-center justify-center">
       <PerfilPhoto />
-      <h1 class="text-[#042F2E] text-[16px] font-medium">
+      <h1 class="text-[var(--c-text-primary)] text-[16px] font-medium">
         {{ user?.full_name }}
       </h1>
-      <p class="text-[#3F3F46CC] text-[14px] font-medium mb-4">
+      <p class="text-[var(--c-text-muted-soft)] text-[14px] font-medium mb-4">
         {{ formatCpf(user?.cpf) }}
       </p>
     </div>
@@ -46,22 +46,22 @@ const handleFetchUser = async (data: IAuthUser) => {
 
       <PerfilFormAcessibilidade />
 
-      <div class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1]">
+      <div class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)]">
         <NuxtLink
           to="/perfil/enderecos"
           class="flex justify-start items-center gap-2 w-full py-2 px-5 cursor-pointer"
         >
-          <LucideMapPin :size="18" color="#042F2E" />
-          <span class="text-[#042F2E] text-[14px] font-medium">
+          <LucideMapPin :size="18" :color="'var(--c-text-primary)'" />
+          <span class="text-[var(--c-text-primary)] text-[14px] font-medium">
             Meus Endereços
           </span>
         </NuxtLink>
         <button
-          class="flex justify-start items-center gap-2 border w-full py-2 px-5 cursor-pointer border-y border-x-0 border-[#99F6E4]"
+          class="flex justify-start items-center gap-2 border w-full py-2 px-5 cursor-pointer border-y border-x-0 border-[var(--c-border-default)]"
           type="button"
         >
-          <LucideUser :size="18" color="#042F2E" />
-          <span class="text-[#042F2E] text-[14px] font-medium">
+          <LucideUser :size="18" :color="'var(--c-text-primary)'" />
+          <span class="text-[var(--c-text-primary)] text-[14px] font-medium">
             Alterar Senha
           </span>
         </button>
@@ -70,8 +70,8 @@ const handleFetchUser = async (data: IAuthUser) => {
           class="flex justify-start items-center gap-2 w-full py-2 px-5 cursor-pointer"
           @click="auth.logout()"
         >
-          <LucideLogOut :size="18" color="#042F2E" />
-          <span class="text-[#042F2E] text-[14px] font-medium">
+          <LucideLogOut :size="18" :color="'var(--c-text-primary)'" />
+          <span class="text-[var(--c-text-primary)] text-[14px] font-medium">
             Sair da Conta
           </span>
         </button>

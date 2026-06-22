@@ -40,7 +40,7 @@ const handleSubmit = async (data: ICreateAddress) => {
 </script>
 
 <template>
-  <div class="w-full bg-[#EAFDF9] min-h-full p-[20px]">
+  <div class="w-full bg-[var(--c-bg-page)] min-h-full p-[20px]">
     <UIHeaderBack title="Novo Endereço" link="/perfil/enderecos" />
 
     <EnderecoForm type="create" @form-submited="handleSubmit" />

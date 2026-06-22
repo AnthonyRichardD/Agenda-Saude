@@ -62,11 +62,11 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
 </script>
 
 <template>
-  <div class="flex flex-col w-full h-full min-h-dvh bg-[#EAFDF9] p-[20px] py-8">
+  <div class="flex flex-col w-full h-full min-h-dvh bg-[var(--c-bg-page)] p-[20px] py-8">
     <UIHeaderBack title="Entrar" link="/" />
     <div class="flex items-center justify-center h-full">
       <UCard
-        class="w-full h-fit rounded-[15px] max-w-2xl border-2 border-[#CCFBF1]"
+        class="w-full h-fit rounded-[15px] max-w-2xl border-2 border-[var(--c-border-subtle)]"
       >
         <UForm
           :schema="schema"
@@ -76,14 +76,14 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
         >
           <div class="flex flex-col items-center gap-1">
             <div
-              class="bg-[#CCFBF1] rounded-[20px] w-[75px] h-[75px] flex items-center justify-center"
+              class="bg-[var(--c-border-subtle)] rounded-[20px] w-[75px] h-[75px] flex items-center justify-center"
             >
               <IconLogo class="mr-[-3px]" width="57px" />
             </div>
-            <h1 class="text-[#042F2E] font-semibold text-[18px]">
+            <h1 class="text-[var(--c-text-primary)] font-semibold text-[18px]">
               Bem vindo de volta!
             </h1>
-            <p class="text-[#0F766E] text-[14px] font-medium text-center">
+            <p class="text-[var(--c-brand-medium)] text-[14px] font-medium text-center">
               Entre com sua conta para continuar
             </p>
           </div>
@@ -111,7 +111,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
               <UIFormCheckBox label="Lembrar de mim?" />
               <NuxtLink
                 to="/recuperar-senha"
-                class="text-[#115E59] text-[12px] font-bold text-center"
+                class="text-[var(--c-brand-dark)] text-[12px] font-bold text-center"
                 >Esqueceu a senha?</NuxtLink
               >
             </div>
@@ -119,14 +119,14 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
 
           <button
             type="submit"
-            class="bg-[#134E4A] text-white font-extrabold text-[16px] w-full h-[50px] rounded-[15px] transition-colors duration-200"
+            class="bg-[var(--c-text-heading)] text-white font-extrabold text-[16px] w-full h-[50px] rounded-[15px] transition-colors duration-200"
           >
             Entrar
           </button>
         </UForm>
 
         <div class="mt-7">
-          <p class="text-[#115E59] text-[12px] font-medium text-center">
+          <p class="text-[var(--c-brand-dark)] text-[12px] font-medium text-center">
             Não tem uma conta?
             <NuxtLink to="/cadastro" class="font-bold">Cadastre-se</NuxtLink>
           </p>

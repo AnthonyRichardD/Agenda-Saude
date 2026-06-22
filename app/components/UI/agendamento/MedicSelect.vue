@@ -53,10 +53,10 @@ watch(selectedOption, (newValue) => {
         </div>
 
         <div class="ml-4">
-          <p class="font-medium text-[14px] text-[#134E4A]">
+          <p class="font-medium text-[14px] text-[var(--c-text-heading)]">
             {{ option.label }}
           </p>
-          <p class="text-[12px] font-bold text-[#0F766E]">
+          <p class="text-[12px] font-bold text-[var(--c-brand-medium)]">
             Disponível para consultas
           </p>
         </div>

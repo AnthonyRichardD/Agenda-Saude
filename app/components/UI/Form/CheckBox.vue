@@ -38,12 +38,12 @@ const internalValue = computed({
     />
 
     <span
-      class="border-[#0F766E] peer-checked:bg-teal-600 w-4 h-4 border-2 rounded-full flex items-center justify-center transition-all"
+      class="border-[var(--c-brand-medium)] peer-checked:bg-teal-600 w-4 h-4 border-2 rounded-full flex items-center justify-center transition-all"
     >
       <LucideCheck class="text-white" />
     </span>
 
-    <span v-if="props.label" class="text-[#0F766E] font-medium text-[12px]">{{
+    <span v-if="props.label" class="text-[var(--c-brand-medium)] font-medium text-[12px]">{{
       props.label
     }}</span>
   </label>

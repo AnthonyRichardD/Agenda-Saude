@@ -54,11 +54,11 @@ onUnmounted(() => {
 
 <template>
   <div
-    class="w-full bg-[#FCFFFE] rounded-[15px] border-2 border-[#CCFBF1] p-[20px]"
+    class="w-full bg-[var(--c-bg-card)] rounded-[15px] border-2 border-[var(--c-border-subtle)] p-[20px]"
   >
     <div class="flex justify-start items-center gap-2 mb-4">
-      <LucideMapPin :size="24" color="#115E59" />
-      <h1 class="text-[#042F2E] text-[16px] font-semibold">
+      <LucideMapPin :size="24" :color="'var(--c-brand-dark)'" />
+      <h1 class="text-[var(--c-text-primary)] text-[16px] font-semibold">
         {{ type === 'create' ? 'Adicionar Endereço' : 'Editar Endereço' }}
       </h1>
     </div>
@@ -152,7 +152,7 @@ onUnmounted(() => {
       >
         <button
           type="submit"
-          class="bg-[#042F2E] font-medium text-white w-full text-[12px] min-[423px]:text-[14px] p-3 rounded-[10px] border-2 border-[#042F2E] cursor-pointer"
+          class="bg-[var(--c-text-primary)] font-medium text-white w-full text-[12px] min-[423px]:text-[14px] p-3 rounded-[10px] border-2 border-[var(--c-text-primary)] cursor-pointer"
         >
           {{ type === 'create' ? 'Adicionar Endereço' : 'Salvar Alterações' }}
         </button>
@@ -160,7 +160,7 @@ onUnmounted(() => {
         <button
           @click.prevent="navigateTo('/perfil/enderecos')"
           type="button"
-          class="border-2 border-[#99F6E4] font-medium w-full text-[#3F3F46] text-[12px] min-[423px]:text-[14px] p-3 rounded-[10px] cursor-pointer"
+          class="border-2 border-[var(--c-border-default)] font-medium w-full text-[var(--c-text-muted)] text-[12px] min-[423px]:text-[14px] p-3 rounded-[10px] cursor-pointer"
         >
           Cancelar
         </button>

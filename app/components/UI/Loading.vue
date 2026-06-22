@@ -8,15 +8,15 @@ const useLoading = useLoadingStore()
   <Transition name="fade">
     <div
       v-if="useLoading.loading"
-      class="h-dvh w-full max-w-md gap-5 fixed z-50 bg-gradient-to-b from-[#042F2E] to-[#0F766E] flex flex-col items-center justify-center"
+      class="h-dvh w-full max-w-md gap-5 fixed z-50 bg-gradient-to-b from-[var(--c-text-primary)] to-[var(--c-brand-medium)] flex flex-col items-center justify-center"
     >
       <div
-        class="bg-[#F5F5F5] rounded-[30px] w-[142px] h-[142px] flex items-center justify-center pulse-scale"
+        class="bg-[var(--c-neutral-bg)] rounded-[30px] w-[142px] h-[142px] flex items-center justify-center pulse-scale"
       >
         <IconLogo class="mr-[-6px]" width="110px" />
       </div>
       <h1 class="text-white font-bold text-[24px]">Agenda Saúde</h1>
-      <p class="text-[#99F6E4] text-[16px] font-bold">Cuidando da sua saúde</p>
+      <p class="text-[var(--c-border-default)] text-[16px] font-bold">Cuidando da sua saúde</p>
 
       <div class="flex items-center gap-2 h-4">
         <div

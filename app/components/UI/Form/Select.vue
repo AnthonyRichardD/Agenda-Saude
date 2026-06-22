@@ -104,9 +104,9 @@ onUnmounted(() => {
           v-for="option in props.options"
           :key="option.value"
           @click="selectOption(option)"
-          class="relative rounded-[10px] flex gap-1 cursor-pointer select-none p-1 text-[#042F2E]"
+          class="relative rounded-[10px] flex gap-1 cursor-pointer select-none p-1 text-[var(--c-text-primary)]"
           :class="{
-            'bg-[#99F6E480]': modelValue === option.value,
+            'bg-[color-mix(in_srgb,var(--c-border-default)_50%,transparent)]': modelValue === option.value,
           }"
         >
           <span

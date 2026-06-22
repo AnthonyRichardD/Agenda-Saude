@@ -120,7 +120,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
 
 <template>
   <div
-    class="flex flex-col w-full h-full min-h-full bg-[#EAFDF9] p-[20px] py-8"
+    class="flex flex-col w-full h-full min-h-full bg-[var(--c-bg-page)] p-[20px] py-8"
   >
     <UIHeaderBack title="Criar Conta" link="/" />
 
@@ -128,12 +128,12 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
       <UCard class="w-full h-fit rounded-[15px] max-w-2xl">
         <div class="flex flex-col items-center gap-1">
           <div
-            class="bg-[#CCFBF1] rounded-[20px] w-[75px] h-[75px] flex items-center justify-center"
+            class="bg-[var(--c-border-subtle)] rounded-[20px] w-[75px] h-[75px] flex items-center justify-center"
           >
             <IconLogo class="mr-[-3px]" width="57px" />
           </div>
-          <h1 class="text-[#042F2E] font-semibold text-[18px]">Cadastre-se</h1>
-          <p class="text-[#0F766E] text-[14px] font-medium text-center">
+          <h1 class="text-[var(--c-text-primary)] font-semibold text-[18px]">Cadastre-se</h1>
+          <p class="text-[var(--c-brand-medium)] text-[14px] font-medium text-center">
             Crie sua conta para acessar o sistema
           </p>
         </div>
@@ -253,8 +253,8 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
             class="font-extrabold text-[16px] w-full h-[50px] rounded-[15px] cursor-pointer"
             :disabled="!state.accept_terms"
             :class="{
-              'bg-[#134E4AB2] text-[#ffffff70]': !state.accept_terms,
-              'bg-[#134E4A] text-white': state.accept_terms,
+              'bg-[var(--c-text-heading)]/70 text-white/44': !state.accept_terms,
+              'bg-[var(--c-text-heading)] text-white': state.accept_terms,
             }"
           >
             Criar Conta
@@ -262,7 +262,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
         </UForm>
 
         <div class="mt-7">
-          <p class="text-[#115E59] text-[12px] font-medium text-center">
+          <p class="text-[var(--c-brand-dark)] text-[12px] font-medium text-center">
             Já tem uma conta?
             <NuxtLink to="/login" class="font-bold">Entrar</NuxtLink>
           </p>
